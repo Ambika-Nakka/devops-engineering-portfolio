@@ -1,0 +1,12 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+terraform/terraform.tfvars
+cdk/.venv/
+cdk/cdk.out/
+cdk/__pycache__/
+__pycache__/
+*.pyc
+response.json
+.DS_Store
